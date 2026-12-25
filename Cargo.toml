@@ -1,0 +1,10 @@
+[package]
+name = "open-diag"
+version = "0.1.0"
+edition = "2021"
+description = "Diagnose and ease causes of frame drops, video stutter and audio glitches"
+license = "Apache-2.0"
+
+[dependencies]
+x3mem = { path = "../x3mem" }
+sysinfo = "0.33"
